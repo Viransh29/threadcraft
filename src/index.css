@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sticker: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+
+  /* Cohesive Artisanal Atelier Palette: Warm Ivory, Deep Navy-Slate, Terracotta, Moss & Gold */
+  --color-linen: #fffdf9;
+  --color-linen-dark: #f4efe6;
+  --color-canvas: #eae2d3;
+
+  --color-ink: #16181f;
+  --color-ink-muted: #525663;
+  --color-indigo-thread: #1d263b;
+  --color-indigo-soft: #2e3d59;
+
+  --color-terracotta: #d9532f;
+  --color-terracotta-dark: #b53d1d;
+  --color-sage: #2d6a4f;
+  --color-sage-soft: #40916c;
+  --color-brass: #dfa837;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-linen);
+    color: var(--color-ink);
+  }
+}
+
+/* Subtle woven linen grain background utility */
+.bg-linen-weave {
+  background-color: var(--color-linen);
+  background-image:
+    linear-gradient(90deg, rgba(29, 38, 59, 0.024) 1px, transparent 1px),
+    linear-gradient(rgba(217, 83, 47, 0.022) 1px, transparent 1px);
+  background-size: 6px 6px;
+}
+
+/* Tailor's chalk shimmer for themed skeleton loaders */
+@keyframes stitchShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-linen {
+  background: linear-gradient(
+    110deg,
+    #f4efe6 25%,
+    #fffdf9 45%,
+    #eae2d3 65%
+  );
+  background-size: 200% 100%;
+  animation: stitchShimmer 1.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.skeleton-atelier {
+  background: linear-gradient(
+    110deg,
+    #1d263b 25%,
+    #283452 45%,
+    #1d263b 65%
+  );
+  background-size: 200% 100%;
+  animation: stitchShimmer 1.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes hangerSway {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(1.1deg);
+  }
+  70% {
+    transform: rotate(-1.1deg);
+  }
+}
+
+.animate-hanger-sway {
+  transform-origin: top center;
+  animation: hangerSway 4.6s ease-in-out infinite;
+}
+
+@keyframes spoolSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spool-spin {
+  animation: spoolSpin 7.5s linear infinite;
+}
+
+@keyframes needleFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-3px) rotate(5deg);
+  }
+}
+
+.animate-needle-float {
+  animation: needleFloat 1.8s ease-in-out infinite;
+}
+
+@keyframes knotPop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-knot-pop {
+  animation: knotPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes tickerLoop {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-ticker-loop {
+  animation: tickerLoop 18s linear infinite;
+}
+
+@keyframes stitchTrace {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.animate-stitch-trace {
+  animation: stitchTrace 2.2s linear infinite;
+}
+
+/* Lightweight localized ambient craft glows & motifs */
+@keyframes atelierAuraA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-28px, 22px, 0);
+  }
+}
+
+.atelier-aura-a {
+  animation: atelierAuraA 18s ease-in-out infinite;
+}
+
+@keyframes atelierAuraB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0);
+  }
+}
+
+.atelier-aura-b {
+  animation: atelierAuraB 22s ease-in-out infinite;
+}
+
+@keyframes atelierMotifDrift {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(18deg) scale(1.06);
+  }
+}
+
+.atelier-motif-drift {
+  animation: atelierMotifDrift 16s ease-in-out infinite;
+}
+
+.atelier-motif-drift-reverse {
+  animation: atelierMotifDrift 20s ease-in-out infinite reverse;
+}

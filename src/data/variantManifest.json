@@ -1,0 +1,162 @@
+{
+  "aravalli-botanical-shirt": {
+    "ivory": [
+      "/images/variants/aravalli-botanical-shirt/ivory/full.jpg",
+      "/images/variants/aravalli-botanical-shirt/ivory/view_1.jpg",
+      "/images/variants/aravalli-botanical-shirt/ivory/view_2.jpg",
+      "/images/variants/aravalli-botanical-shirt/ivory/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/aravalli-botanical-shirt/sage/full.jpg",
+      "/images/variants/aravalli-botanical-shirt/sage/view_1.jpg",
+      "/images/variants/aravalli-botanical-shirt/sage/view_2.jpg",
+      "/images/variants/aravalli-botanical-shirt/sage/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/aravalli-botanical-shirt/charcoal/full.jpg",
+      "/images/variants/aravalli-botanical-shirt/charcoal/view_1.jpg",
+      "/images/variants/aravalli-botanical-shirt/charcoal/view_2.jpg",
+      "/images/variants/aravalli-botanical-shirt/charcoal/view_3.jpg"
+    ]
+  },
+  "goa-kadhai-resort-shirt": {
+    "sand": [
+      "/images/variants/goa-kadhai-resort-shirt/sand/full.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sand/view_1.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sand/view_2.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sand/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/goa-kadhai-resort-shirt/sage/full.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sage/view_1.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sage/view_2.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/sage/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/goa-kadhai-resort-shirt/charcoal/full.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/charcoal/view_1.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/charcoal/view_2.jpg",
+      "/images/variants/goa-kadhai-resort-shirt/charcoal/view_3.jpg"
+    ]
+  },
+  "spiti-kantha-popover": {
+    "indigo": [
+      "/images/variants/spiti-kantha-popover/indigo/full.jpg",
+      "/images/variants/spiti-kantha-popover/indigo/view_1.jpg",
+      "/images/variants/spiti-kantha-popover/indigo/view_2.jpg",
+      "/images/variants/spiti-kantha-popover/indigo/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/spiti-kantha-popover/sage/full.jpg",
+      "/images/variants/spiti-kantha-popover/sage/view_1.jpg",
+      "/images/variants/spiti-kantha-popover/sage/view_2.jpg",
+      "/images/variants/spiti-kantha-popover/sage/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/spiti-kantha-popover/charcoal/full.jpg",
+      "/images/variants/spiti-kantha-popover/charcoal/view_1.jpg",
+      "/images/variants/spiti-kantha-popover/charcoal/view_2.jpg",
+      "/images/variants/spiti-kantha-popover/charcoal/view_3.jpg"
+    ]
+  },
+  "kutch-crest-tee": {
+    "ivory": [
+      "/images/variants/kutch-crest-tee/ivory/full.jpg",
+      "/images/variants/kutch-crest-tee/ivory/view_1.jpg",
+      "/images/variants/kutch-crest-tee/ivory/view_2.jpg",
+      "/images/variants/kutch-crest-tee/ivory/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/kutch-crest-tee/charcoal/full.jpg",
+      "/images/variants/kutch-crest-tee/charcoal/view_1.jpg",
+      "/images/variants/kutch-crest-tee/charcoal/view_2.jpg",
+      "/images/variants/kutch-crest-tee/charcoal/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/kutch-crest-tee/sage/full.jpg",
+      "/images/variants/kutch-crest-tee/sage/view_1.jpg",
+      "/images/variants/kutch-crest-tee/sage/view_2.jpg",
+      "/images/variants/kutch-crest-tee/sage/view_3.jpg"
+    ]
+  },
+  "loom-monogram-overshirt": {
+    "charcoal": [
+      "/images/variants/loom-monogram-overshirt/charcoal/full.jpg",
+      "/images/variants/loom-monogram-overshirt/charcoal/view_1.jpg",
+      "/images/variants/loom-monogram-overshirt/charcoal/view_2.jpg",
+      "/images/variants/loom-monogram-overshirt/charcoal/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/loom-monogram-overshirt/sage/full.jpg",
+      "/images/variants/loom-monogram-overshirt/sage/view_1.jpg",
+      "/images/variants/loom-monogram-overshirt/sage/view_2.jpg",
+      "/images/variants/loom-monogram-overshirt/sage/view_3.jpg"
+    ],
+    "sand": [
+      "/images/variants/loom-monogram-overshirt/sand/full.jpg",
+      "/images/variants/loom-monogram-overshirt/sand/view_1.jpg",
+      "/images/variants/loom-monogram-overshirt/sand/view_2.jpg",
+      "/images/variants/loom-monogram-overshirt/sand/view_3.jpg"
+    ]
+  },
+  "deccan-loom-botanical-tee": {
+    "ivory": [
+      "/images/variants/deccan-loom-botanical-tee/ivory/full.jpg",
+      "/images/variants/deccan-loom-botanical-tee/ivory/view_1.jpg",
+      "/images/variants/deccan-loom-botanical-tee/ivory/view_2.jpg",
+      "/images/variants/deccan-loom-botanical-tee/ivory/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/deccan-loom-botanical-tee/charcoal/full.jpg",
+      "/images/variants/deccan-loom-botanical-tee/charcoal/view_1.jpg",
+      "/images/variants/deccan-loom-botanical-tee/charcoal/view_2.jpg",
+      "/images/variants/deccan-loom-botanical-tee/charcoal/view_3.jpg"
+    ]
+  },
+  "udaipur-flax-plain-shirt": {
+    "sage": [
+      "/images/variants/udaipur-flax-plain-shirt/sage/full.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/sage/view_1.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/sage/view_2.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/sage/view_3.jpg"
+    ],
+    "ivory": [
+      "/images/variants/udaipur-flax-plain-shirt/ivory/full.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/ivory/view_1.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/ivory/view_2.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/ivory/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/udaipur-flax-plain-shirt/charcoal/full.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/charcoal/view_1.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/charcoal/view_2.jpg",
+      "/images/variants/udaipur-flax-plain-shirt/charcoal/view_3.jpg"
+    ]
+  },
+  "supima-atelier-plain-tee": {
+    "ivory": [
+      "/images/variants/supima-atelier-plain-tee/ivory/full.jpg",
+      "/images/variants/supima-atelier-plain-tee/ivory/view_1.jpg",
+      "/images/variants/supima-atelier-plain-tee/ivory/view_2.jpg",
+      "/images/variants/supima-atelier-plain-tee/ivory/view_3.jpg"
+    ],
+    "charcoal": [
+      "/images/variants/supima-atelier-plain-tee/charcoal/full.jpg",
+      "/images/variants/supima-atelier-plain-tee/charcoal/view_1.jpg",
+      "/images/variants/supima-atelier-plain-tee/charcoal/view_2.jpg",
+      "/images/variants/supima-atelier-plain-tee/charcoal/view_3.jpg"
+    ],
+    "sage": [
+      "/images/variants/supima-atelier-plain-tee/sage/full.jpg",
+      "/images/variants/supima-atelier-plain-tee/sage/view_1.jpg",
+      "/images/variants/supima-atelier-plain-tee/sage/view_2.jpg",
+      "/images/variants/supima-atelier-plain-tee/sage/view_3.jpg"
+    ],
+    "sand": [
+      "/images/variants/supima-atelier-plain-tee/sand/full.jpg",
+      "/images/variants/supima-atelier-plain-tee/sand/view_1.jpg",
+      "/images/variants/supima-atelier-plain-tee/sand/view_2.jpg",
+      "/images/variants/supima-atelier-plain-tee/sand/view_3.jpg"
+    ]
+  }
+}
