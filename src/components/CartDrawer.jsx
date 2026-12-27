@@ -240,9 +240,6 @@ export default function CartDrawer({
                 <RollingNumber prefix="₹" value={finalSubtotal} />
               </span>
             </div>
-            <p className="mt-1 font-mono text-[10px] text-ink-muted">
-              Front-end prototype · Checkout &amp; payments intentionally omitted
-            </p>
             <button
               type="button"
               onClick={onClose}

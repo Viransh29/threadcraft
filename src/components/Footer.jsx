@@ -295,7 +295,7 @@ export default function Footer({ onNavigate }) {
         {/* Bottom Copyright & Animated Back-to-Top Needle Button */}
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-linen/10 pt-6 text-xs text-linen/55 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} Threadcraft Menswear Atelier · Craft-First E-Commerce Front-End.
+            © {new Date().getFullYear()} Threadcraft Menswear Atelier. All rights reserved.
           </p>
 
           <motion.button
