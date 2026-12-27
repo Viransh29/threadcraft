@@ -319,7 +319,7 @@ export default function Footer({ onNavigate }) {
           className="mt-6 select-none overflow-hidden text-center pointer-events-none"
           aria-hidden="true"
         >
-          <span className="font-serif text-[4.5rem] sm:text-[8rem] lg:text-[10.5rem] font-semibold tracking-[0.08em] lowercase leading-none text-linen">
+          <span className="block whitespace-nowrap font-serif text-[clamp(2.9rem,16vw,5.25rem)] sm:text-[clamp(5.2rem,13.5vw,8rem)] lg:text-[clamp(7.5rem,12vw,10.5rem)] font-semibold tracking-[0.04em] sm:tracking-[0.08em] lowercase leading-none text-linen">
             threadcraft
           </span>
         </motion.div>
